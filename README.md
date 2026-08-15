@@ -12,7 +12,7 @@
  
  • Network Disconnection: Your client device and the server are not connected to the same local network (LAN/Wi-Fi).
  
- • Incorrect Port or IP Address:** You might be trying to access the dashboard using the wrong port number or an outdated server IP address.
+ • Incorrect Port or IP Address: You might be trying to access the dashboard using the wrong port number or an outdated server IP address.
 
 
 ##  How to Fix
